@@ -1,0 +1,486 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, sans-serif;
+    max-width: 100%;
+    height: auto;
+}
+
+/*header*/
+.headercontainer {
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-around;
+    align-items: center; */
+    height: 180px;
+    font-size: 1.4rem;
+    /* border-bottom: 1px, solid black; */
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 8px 16px;
+    background-color: #fff;
+}
+.first-sec{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10px 0;
+    gap: 20px;
+    
+}
+
+.navlinks1 {
+    display: flex;
+    
+    justify-content: center;
+}
+
+.navlinks1 ul {
+    display: flex;
+    gap: 10%;
+}
+
+.navlinks1 ul,
+li,
+a {
+    text-decoration: none;
+    color: blue;
+    list-style: none;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    display: flex;
+    align-items: center;
+}
+
+.navlinks1 span{
+color: blue;
+}
+.navlinks1 :hover {
+    color: rgb(23, 89, 175);
+}
+.navlinks {
+    display: flex;
+    width: 50%;
+    justify-content: center;
+}
+.bottom-sec{
+    display:flex;
+    justify-content: space-between;
+}
+
+.navlinks ul {
+    display: flex;
+    gap:7.5%;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.navlinks ul,
+li,
+a {
+    text-decoration: none;
+    color: black;
+    list-style: none;
+    /* display: flex; */
+    /* white-space: nowrap; */
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.navlinks :hover {
+    color: rgb(23, 89, 175);
+}
+.nav-menu li, a{
+    display: flex;
+    flex-direction: column;
+}
+
+/*main body*/
+.maincontainer {
+    width: 100%;
+}
+.herosection {
+  width: 100vw;      
+  height: 70vh;     
+  display: flex;
+  overflow: hidden; 
+  padding-bottom: 40px;  
+}
+
+
+.left-half {
+  width: 40%;       
+  height: 100%;      
+  background-image: url('images/Rectangle 5.png');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.6;
+  color: #fff;
+}
+
+.left-half span {
+  color: yellow;
+}
+
+.green-btn {
+  width: 70%;
+  display: flex;
+  justify-content: space-around;
+  background-color: #00952D;
+  text-transform: uppercase;
+}
+
+.green-btn button {
+  background: transparent;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* 4. Right Half (Peach Banner Section) */
+.right-half {
+  width: 60%;         
+  height: 100%;       
+  background-color: #F7C59F;
+  display: flex;
+  
+  align-items: center;
+  justify-content: center;
+  line-height: 1.6;
+  color: #000;        
+}
+.baner-text{
+    display: flex;
+    flex-direction: column;
+    line-height: 1.6;
+}
+.baner-text button{
+    background-color: #00952D;
+    padding: 5%;
+}
+.hero2{
+    background-color: #dbd2d2;
+}
+.hero2 img{
+
+padding: 2.5%;
+
+}
+
+.products{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    justify-items: center;
+    padding-bottom: 40px;
+}
+.cards{
+    padding:10px;
+    border: 1px solid wheat;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 15px;
+}
+/* .cards img{
+    aspect-ratio: 1 / 1;
+} */
+.cards:hover {
+  transform: scale(1.05); 
+ box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15); 
+}
+.products2{
+     display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    justify-items: center;
+    gap:3.2rem;
+   justify-content: space-between;
+}
+.slider-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+/* Horizontal track setup */
+.slider {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding: 16px 8px; /* Room for shadow and hover scale */
+}
+
+/* Custom styled scrollbar */
+.slider::-webkit-scrollbar {
+  height: 8px;
+}
+
+.slider::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.slider::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 10px;
+}
+
+.slider::-webkit-scrollbar-thumb:hover {
+  background: #888;
+}
+.cards3 {
+  flex: 0 0 280px; /* Fixed card width */
+  scroll-snap-align: start;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  
+  /* Smooth transition for zoom, lift, and image scale */
+  transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1), box-shadow 0.3s ease;
+  cursor: pointer;
+  
+}
+.slider-track {
+  display: flex;
+  gap: 24px;
+  width: max-content;
+  /* 25s loop duration - adjust speed here */
+  animation: scrollTrack 25s linear infinite; 
+}
+
+/* Pause scroll when hovering over any card so users can click/read */
+.slider-container:hover .slider-track {
+  animation-play-state: paused;
+}
+
+@keyframes scrollTrack {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    /* Shifts exact distance of the first set of 8 cards + gaps */
+    transform: translateX(calc(-280px * 8 - 24px * 8)); 
+  }
+}
+
+/*footer*/
+.footersrction {
+    padding-top: 20px;
+    max-width: 100%;
+    font-size: 1.2re;
+}
+
+.footercontainer2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    justify-items: center;
+
+}
+
+.text3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.text3 h3 {
+    text-transform: uppercase;
+}
+
+.text3 img {
+    position: absolute;
+    width: 50px;
+    height: 48px;
+}
+
+.footercontainer2 p {
+    width: 10rem;
+
+}
+
+.text3 span {
+    position: relative;
+    color: #293688;
+    left: 10%;
+    font-size: 50px;
+}
+
+.footercontainer3 {
+    border-top: 1px solid black;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    padding: 20px 0;
+    justify-items: center;
+}
+
+.footer-img {
+    width: 50%;
+    display: flex;
+    justify-content: space-evenly;
+}
+.menu-btn {
+  display: none;
+}
+
+.menu-btn button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+}
+
+.menu-btn .material-symbols-outlined {
+  font-size: 28px;
+  color: #333;
+}
+/*media*/
+@media screen and (max-width: 640px) {
+  .navlinks,
+  .navlinks1 {
+    display: none !important;
+  }
+}
+
+@media screen and (max-width: 640px) {
+
+  /* Reset layout constraints */
+  html, body {
+    overflow-x: hidden;
+  }
+
+  /* Header adjustments */
+  .headercontainer {
+    height: auto;
+    font-size: 1rem;
+    padding: 10px;
+  }
+
+  .first-sec {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .bottom-sec {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .navlinks, .navlinks1 {
+    width: 100%;
+  }
+
+  .navlinks ul, .navlinks1 ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  /* Hero Section: Stack vertically instead of side-by-side */
+  .herosection {
+    flex-direction: column;
+    height: auto;
+    width: 100%;
+  }
+
+  .left-half, .right-half {
+    width: 100%;
+    height: auto;
+    padding: 30px 15px;
+  }
+
+  .right-half {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .green-btn {
+    width: 90%;
+  }
+
+  /* Products Grid setup for smaller screens */
+  .products, .products2 {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 15px;
+    padding: 10px;
+  }
+
+  /* Slider adjustments */
+  .cards3 {
+    flex: 0 0 220px; /* Reduce card width for mobile */
+  }
+
+  /* Footer adjustments */
+  .footercontainer2, .footercontainer3 {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .footer-img {
+    width: 100%;
+  }
+}
+
+
+/* 2. Extra Small Screens / Mobile Phones (320px) */
+@media screen and (max-width: 320px) {
+
+  /* Prevent text overlapping on tiny displays */
+  .headercontainer {
+    font-size: 0.9rem;
+  }
+
+  .search-box {
+    padding: 5px 10px;
+  }
+
+  /* Ensure Hero contents fit */
+  .left-half, .right-half {
+    padding: 20px 10px;
+  }
+
+  .left-half h1, .right-half h2 {
+    font-size: 1.2rem;
+  }
+
+  .green-btn {
+    width: 100%;
+    font-size: 0.8rem;
+  }
+
+  /* Compact grid cards so 2 columns still fit or 1 fits cleanly */
+  .products, .products2 {
+    grid-template-columns: 1fr;
+  }
+
+  /* Slider cards fit smaller screens without breaking layout */
+  .cards3 {
+    flex: 0 0 100%;
+  }
+}
+@media screen and (min-width: 641px) {
+  .menu-btn {
+    display: block;
+  }
+}
